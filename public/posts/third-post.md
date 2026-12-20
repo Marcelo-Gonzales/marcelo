@@ -25,7 +25,7 @@ As stated earlier, the critical load is the axial load a column is subjected to 
 
 ![Simple Column](https://mechanics.ju.se/SolidMechanics/graphics/Buckling_spring_model.svg)
 
-*Figure 1: Bar And Spring Model (Cenanovic, n.d. [2])*
+*Figure 1: Bar And Spring Model (Cenanovic, n.d. [1])*
 
 This force **P**, mentioned in the previous paragraph, will cause a deflection at $\frac{L}{2}$ of $\theta\frac{L}{2}$. $\theta$ is the angle the column makes with the vertical line created by the load **P**. The deflection is also $\theta\frac{L}{2}$ because we are assuming the angle that the column makes against the vertical axis is small. Furthermore, based on the previous assumptions, the restoring force of the spring is $F = k\theta\frac{L}{2}$. **P** also has two horizontal components $P_{x} = P \tan\theta$ and again due to the small angle assumption, the aforementioned equation becomes $P_x{} = P\theta$.
 
