@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
+import remarkMath from 'remark-math';
+import rehypeKatex from 'rehype-katex';
+import 'katex/dist/katex.min.css';
 
 function BlogPost({ slug }) {
     const [content, setContent] = useState('');
@@ -46,7 +49,7 @@ function BlogPost({ slug }) {
 
     return (
         <article style={{ padding: '50px', maxWidth: '800px', margin: '0 auto' }}>
-            <ReactMarkdown>{content}</ReactMarkdown>
+            <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>{content}</ReactMarkdown>
         </article>
     );
 }

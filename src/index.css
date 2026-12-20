@@ -104,3 +104,24 @@ ul {
   opacity: 1;
 }
 
+.markdown-body p {
+  line-height: 1.9;
+}
+
+.katex {
+  font-size: 1em !important;
+  line-height: normal !important;
+}
+
+.katex-display {
+  margin: 0.75em 0 !important;
+}
+
+.katex .msupsub {
+  font-size: 85% !important;
+  padding-left: 0.08em;
+}
+
+.katex .mfrac .vlist-t2 > .vlist-r:first-child > .vlist > span:first-child {
+  padding-top: 0.18em;
+}
